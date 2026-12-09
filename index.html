@@ -1,209 +1,420 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-    <title>Julius Z. Fan | Web Portfolio</title>
-    <link href="css/index.css" rel="stylesheet">
-    <link href="lib/fontello/css/fontello.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julius Fan — AI Engineer at Adobe</title>
+  <meta name="description" content="Julius Fan is an AI engineer at Adobe focused on machine learning, evaluation, and ethical use of AI in everyday products. He holds an M.S. in Computer Science from Georgia Tech's OMSCS program and a B.S. in Computer Science from UC Santa Cruz.">
+  <meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171511" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Julius Fan — AI Engineer at Adobe">
+  <meta property="og:description" content="AI engineer at Adobe focused on machine learning, evaluation, and ethical use of AI in everyday products.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23a9502e'/%3E%3Ctext x='50' y='67' font-family='Georgia,serif' font-size='42' font-weight='700' fill='%23fff8f0' text-anchor='middle'%3EJF%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="lib/fontello/css/fontello.css">
+  <link rel="stylesheet" href="css/index.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 
-<body>
-    <header class="header-container">
-    </header>
-    <main>
-        <div class="container">
-            <div class="lead">
-                <h1 class="lead__heading">Hi, I'm Julius Fan </h1>
-                <div class="lead__sub">
-                     <u><b> Data Scientist / Software Engineer </b></u>
-                </div>
-                <div class="lead__sub">
-                    <p>Hi! I'm a recent graduate from the University of California - Santa Cruz. I graduated in June 2020 with a B.S. in Computer Science and Minor in Applied Math and Statistics.</p> 
-                    <p>My interests include Data Science, Game Theory, and using computers to better our everyday lives. I would love to develop technologically inspired solutions for you!</p>
-               </div>
+<body id="top">
+  <div class="page-bg" aria-hidden="true">
+    <span class="page-bg__wash page-bg__wash--clay"></span>
+    <span class="page-bg__wash page-bg__wash--sage"></span>
+    <span class="page-bg__wash page-bg__wash--ochre"></span>
+    <svg class="page-bg__lines" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <g fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+        <path d="M-120 90C90 20 250 30 400 130S650 300 830 220 1080 60 1260 120 1500 290 1740 190"/>
+        <path d="M-120 170C90 100 260 110 410 210S660 380 840 300 1090 140 1270 200 1510 370 1740 270"/>
+        <path d="M-120 250C120 180 280 190 430 290S680 460 860 380 1110 220 1290 280 1530 450 1740 350"/>
+        <path d="M-120 330C120 260 300 270 450 370S700 540 880 460 1130 300 1310 360 1550 530 1740 430"/>
+        <path d="M-120 430C120 360 300 370 450 470S700 640 880 560 1130 400 1310 460 1550 630 1740 530"/>
+        <path d="M-120 520C140 450 320 460 470 560S720 730 900 650 1150 490 1330 550 1570 720 1740 620"/>
+        <path d="M-120 620C140 550 340 560 490 660S740 830 920 750 1170 590 1350 650 1590 820 1740 720"/>
+        <path d="M-120 720C140 650 360 660 510 760S760 930 940 850 1190 690 1370 750 1610 920 1740 820"/>
+        <path d="M-120 820C140 750 380 760 530 860S780 1030 960 950 1210 790 1390 850 1630 1020 1740 920"/>
+        <path d="M-120 930C160 860 400 870 570 960S840 1110 1040 1030 1320 880 1510 930 1690 1010 1760 980" class="line-sage"/>
+        <path d="M-120 380C160 260 320 240 520 360S860 620 1080 480 1400 220 1720 360" class="line-clay"/>
+        <path d="M-120 700C180 620 360 700 540 780S900 900 1120 760 1450 580 1720 700" class="line-ochre"/>
+      </g>
+    </svg>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-                <div class="call-to-action">
-                    <a href="resume.pdf" target="_blank" class="btn btn--primary btn--lg">View my resume</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">JF</span>
+        <span class="brand__text">Julius Fan</span>
+      </a>
 
-                    <div class="socials">
-                        <a class="socials__link" href="https://github.com/concealedtea" target="_blank">
-                            <i class="icon-github-circled"></i>
-                        </a>
-                        <a class="socials__link" href="mailto:juliusfan98@gmail.com" target="_blank">
-                            <i class="icon-mail-alt"></i>
-                        </a>
-                        <a class="socials__link" href="https://www.linkedin.com/in/julius-fan-1a2b55135/" target="_blank">
-                            <i class="icon-linkedin-squared"></i>
-                        </a>
-                        Mobile: (+1) 949-325-4087
-                    </div>
-                </div>
+      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--primary btn--small nav-cta" href="resume.pdf" target="_blank" rel="noopener">
+          Resume <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="about">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>AI Engineer at Adobe</p>
+          <h1 class="hero__title">Hi, I'm <span class="hero__name">Julius Fan<svg class="hero__underline" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C58 2 148 1 237 5"/></svg><span class="hero__spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1c1.2 7.2 4.8 10.8 12 12-7.2 1.2-10.8 4.8-12 12-1.2-7.2-4.8-10.8-12-12 7.2-1.2 10.8-4.8 12-12Z"/></svg></span></span>.</h1>
+          <p class="hero__lede">
+            I'm an AI engineer at Adobe, focused on machine learning, evaluation, and ethical use of AI in everyday products. I studied computer science at Georgia Tech, where I earned my M.S. with a machine learning specialization, and at UC Santa Cruz, where I earned my B.S. and minored in applied math and statistics.
+          </p>
+          <p class="hero__lede">
+            I care about building AI that is useful, carefully evaluated, and responsible in daily products — technology that feels thoughtful, human, and worth trusting.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="resume.pdf" target="_blank" rel="noopener">View my resume</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <div class="hero__socials">
+            <a class="social-btn" href="https://github.com/concealedtea" target="_blank" rel="noopener" aria-label="GitHub profile">
+              <i class="icon-github-circled" aria-hidden="true"></i>
+            </a>
+            <a class="social-btn" href="mailto:juliusfan98@gmail.com" aria-label="Send an email">
+              <i class="icon-mail-alt" aria-hidden="true"></i>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/juliusfan/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+              <i class="icon-linkedin-squared" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Quick profile">
+          <div class="profile-card__head">
+            <div class="profile-card__avatar" aria-hidden="true">JF</div>
+            <div>
+              <p class="profile-card__name">Julius Fan</p>
+              <p class="profile-card__role">AI Engineer at Adobe</p>
             </div>
-        </div>
-        <div class="container experience-container">
-            <h1><u>Experience</u></h1>
-            <div class="timeline">
-                <div class="timeline__line"></div>
-                <div class="timeline__item">
-                    <div class="experience">
-                        <header class="experience__header">June 2019 - September 2019</header>
-                        <h2 class="experience__name">
-                            Software Engineer <b>@</b> Spigot Inc.
-                        </h2>
-                        <div class="experience">
-                            <h4 class="skill-tag">
-                                Redshift
-                            </h4>
-                            <h4 class="skill-tag">
-                                C#
-                            </h4>
-                            <h4 class="skill-tag">
-                                Python
-                            </h4>
-                            <h4 class="skill-tag">
-                                AWS Lambda
-                            </h4>
-                        </div>
-                        <div class="skill-tags">
-                        </div>
-                        <ul>
-                            <li>Increased quarterly revenue by 14% through creating a custom dashboard to display future customer prospect predictions.</li>
-                            <li>Improved User Profiling by utilizing K-means clustering and market segmentation to divide consumers into more manageable buckets.</li>
-                            <li>Constructed data processing pipeline using C# and SQL to provide information to the marketing department.</li>
-                            <li>Built a front-end to facilitate making complex search queries by other team members.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline__item">
-                    <div class="experience">
-                        <header class="experience__header">June 2018 - September 2018</header>
-                        <h2 class="experience__name">
-                                Business Intelligence Intern <b>@</b> Spigot Inc.
-                        </h2>
-                        <div class="experience">
-                            <h4 class="skill-tag">
-                                Excel
-                            </h4>
-                            <h4 class="skill-tag">
-                                C#
-                            </h4>
-                            <h4 class="skill-tag">
-                                Python
-                            </h4>
-                            <h4 class="skill-tag">
-                                SQL
-                            </h4>
-                            <h4 class="skill-tag">
-                                Octave
-                            </h4>
-                            <h4 class="skill-tag">
-                                AWS S3
-                            </h4>
-                        </div>
-                        <div class="skill-tags">
-                        </div>
-                        <ul>
-                            <li>Improved Customer Lifetime Value by 8% utilizing a live quadrant modeling system to better model when and why customers would click.</li>
-                            <li>Shifted Advertiser Budget Allocations to reduce unnecessary expenditures by developing Python scripts to monitor AWS Redshift databases.</li>
-                            <li>Spearheaded multi-stage customer acquisition plans to allow for better retention rate using data analytics in order to drive action in purchasing customers that were more active earlier on.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline__item">
-                        <div class="experience">
-                            <header class="experience__header">June 2017 - September 2017</header>
-                            <h2 class="experience__name">
-                                Machine Learning Intern <b>@</b> Genimous Technology
-                            </h2>
-                            <div class="experience">
-                                <h4 class="skill-tag">
-                                    Python
-                                </h4>
-                                <h4 class="skill-tag">
-                                    SK-Learn
-                                </h4>
-                                <h4 class="skill-tag">
-                                    Numpy/Scipy
-                                </h4>
-                                <h4 class="skill-tag">
-                                    Tensorflow
-                                </h4>
-                            </div>
-                            <div class="skill-tags">
-                            </div>
-                            <ul>
-                                <li>Filtered 92% of fraudulent clicks for clients by utilizing Python clustering methods to group bot accounts.</li>
-                                <li>Drastically improved ad revenue by implementing FTRL algorithm to adjust click weighting of consumers.</li>
-                                <li>Decreased quarterly spending by over 15% by implementing server-side fraudulent activity checks.</li>
-                            </ul>
-                        </div>
-                    </div>
+          </div>
+
+          <dl class="profile-card__facts">
+            <div class="fact">
+              <dt>Education</dt>
+              <dd>M.S. Computer Science<span>Georgia Institute of Technology · OMSCS · 2025</span></dd>
             </div>
-        </div>
-        <div class="container project-container">
-            <h1><u>My Projects</u></h1>
-            <div class="project">
-                <div class="project__img-container">
-                    <img class="project__img" src="img/paint_cover.PNG" alt="Paint_Screenshot" style="width:300px;height:200px;margin:0px 0px 0px 0px">
-                </div>
-                <div class="project__details">
-                    <h2 class="project__name">
-                        P.AI.NT (Fall 2018)
-                    </h2>
-                    <div class="skill-tags">
-                        <div class="skill-tag">Python</div>
-                        <div class="skill-tag">TensorFlow</div>
-                        <div class="skill-tag">CNN</div>
-                        <div class="skill-tag">DeepCopy</div>
-                        <div class="skill-tag">Numpy/Scipy</div>
-                    </div>
-                    <p>
-                        Used Logarithmic Loss functions to improve image style copying between paintings and images. Based on the fast-transfer research of Ulyanov and Gatys.
-                        Innovated new approach to traditional image styling algorithms.
-                        <div>
-                            <a class="btn" href="paint_conference.pdf" target="_blank">View Paper</a>
-                        </div>
-                    </p>
-                </div>
+            <div class="fact">
+              <dt>Undergrad</dt>
+              <dd>B.S. Computer Science<span>UC Santa Cruz · Minor in Applied Math and Statistics</span></dd>
             </div>
-        </div>
-        <div class="container project-container">
-            <h1><u>Relevant Coursework</u></h1>
-            <div class="skill-tag">Algorithms and Abstract Data Types</div>
-            <div class="skill-tag">Computational Complexities</div>
-            <div class="skill-tag">Applied Discrete Math</div>
-            <div class="skill-tag">Artificial Intelligence</div>
-            <div class="skill-tag">Machine Learning</div>
-            <div class="skill-tag">Comparative Programming Languages</div>
-            <div class="skill-tag">Computational Models</div>
-            <div class="skill-tag">Computer Architecture</div>
-            <div class="skill-tag">Algorithm Analysis</div>
-            <div class="skill-tag">Data Structures</div>
-            <div class="skill-tag">Linear Algebra</div>
-            <div class="skill-tag">Operating Systems</div>
-            <div class="skill-tag">Ordinary Differential Equations</div>
-            <div class="skill-tag">Probability and Stochastic Analysis</div>
-            <div class="skill-tag">Vector Calculus I/II/III</div>
-            <div class="skill-tag">Web Applications</div>
-            <div class="skill-tag">Software Engineering</div>
-            <div class="skill-tag">Database Systems I/II</div>
-            <div class="skill-tag">Distributed Systems</div>
-            <div class="skill-tag">Classical and Bayesian Inference</div>
-        </div>
-        <div class="container">
-            <div class='contact'>
-                <h2><u>Contact</u></h2>
-                <p class='contact__msg'>I'm currently available for full-time work. If you're interested in working with me, please get in touch through my email <a href='mailto:juliusfan98@gmail.com'>juliusfan98@gmail.com</a>.
+            <div class="fact">
+              <dt>Based</dt>
+              <dd>San Francisco Bay Area</dd>
             </div>
+            <div class="fact">
+              <dt>Focus</dt>
+              <dd>Machine learning, evaluation, and ethical use of AI in everyday products</dd>
+            </div>
+            <div class="fact">
+              <dt>Currently</dt>
+              <dd><span class="status"><span class="status__dot" aria-hidden="true"></span>AI Engineer at Adobe</span></dd>
+            </div>
+          </dl>
+
+          <a class="profile-card__link" href="https://www.linkedin.com/in/juliusfan/" target="_blank" rel="noopener">
+            Connect on LinkedIn <span aria-hidden="true">→</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Experience</p>
+          <h2 class="section__title">Where I've worked</h2>
         </div>
-    </main>
-    <footer class='footer'>
-        <h1 class='footer__name'>Julius Fan</h1>
-        <h2 class='footer__title'>Data Scientist / Software Engineer</h2>
-    </footer>
-    <script src="js/index.js"></script>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <article class="card experience-card">
+              <div class="experience-card__top">
+                <h3 class="experience-card__role">Adobe</h3>
+                <p class="pill">Mar 2021 – Present · San Jose, CA</p>
+              </div>
+              <p class="experience-card__summary">
+                I work on Acrobat &amp; Reader as an AI engineer, focusing on machine learning, evaluation, and ethical use of AI in everyday products.
+              </p>
+              <ul class="chips" aria-label="Focus areas">
+                <li class="chip">Machine Learning</li>
+                <li class="chip">Evaluation</li>
+                <li class="chip">Ethical AI</li>
+                <li class="chip">Acrobat &amp; Reader</li>
+              </ul>
+              <ol class="roles" aria-label="Roles at Adobe">
+                <li class="role">
+                  <h4 class="role__title">Machine Learning Engineer</h4>
+                  <p class="role__meta">2026 – Present · San Jose, California</p>
+                  <ul class="bullets role__bullets">
+                    <li>Delivered a one-click PLG evaluation dataset for the School Work documents category with a 92.2% perfect-score rate; analyzed lower-scoring subcategories to give training teams actionable feedback.</li>
+                    <li>Led Prompt Poet integration into VGT; demos and info sessions drove adoption across Omni, podcasts, and the Venice GenTech team, speeding up prompt engineering.</li>
+                    <li>Expanded AutoEval for the Tesseract Intelligent Prompt initiative with 4 base models and 3 new metrics, adding visualizations that cut manual analysis by 10+ hours per week.</li>
+                    <li>Partnered with the Agentic Framework team on AI pipeline integrations, bridging evaluation approaches between the Tesseract and Agentic teams.</li>
+                  </ul>
+                </li>
+                <li class="role">
+                  <h4 class="role__title">AI Software Development Engineer</h4>
+                  <p class="role__meta">2025 – 2026 · Waltham, Massachusetts</p>
+                  <ul class="bullets role__bullets">
+                    <li>Architected Bias AutoEvaluation and integrated it into FastPass, cutting evaluation turnaround from 2–3 days to under 3 hours.</li>
+                    <li>Delivered Go/No-Go evaluations for the Offline Assistant across Qwen3 and GPT-5; supported BabelDoc and Gemini evaluation work.</li>
+                    <li>Designed diversity and contextual-intelligence metrics for Intelligent Prompt autocomplete, presented AutoEval to leadership, and led the Ethics Brown Bag demo.</li>
+                  </ul>
+                </li>
+                <li class="role">
+                  <h4 class="role__title">Software Development Engineer</h4>
+                  <p class="role__meta">2023 – 2025 · Waltham, Massachusetts</p>
+                  <ul class="bullets role__bullets">
+                    <li>Led the Bias evaluation component across five milestone releases, supporting ethics reviews and release go/no-go decisions.</li>
+                    <li>Designed Bias datasets and co-developed Bias AutoEval; led ML auto-triage (STAR) toward EKS/Kubernetes with Helm, and proposed "Atlas as a Service."</li>
+                  </ul>
+                </li>
+              </ol>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <article class="card experience-card">
+              <div class="experience-card__top">
+                <h3 class="experience-card__role">Software Engineer <span class="at">at</span> Spigot, Inc.</h3>
+                <p class="pill">Aug 2020 – Mar 2021 · Fort Myers, FL</p>
+              </div>
+              <p class="experience-card__summary">
+                Returned to Spigot full-time after graduating from UC Santa Cruz.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <article class="card experience-card">
+              <div class="experience-card__top">
+                <h3 class="experience-card__role">Software Engineer Intern <span class="at">at</span> Spigot, Inc.</h3>
+                <p class="pill">Jun 2018 – Sep 2019 · Cape Coral, FL</p>
+              </div>
+              <ul class="chips" aria-label="Technologies used">
+                <li class="chip">Excel</li>
+                <li class="chip">C#</li>
+                <li class="chip">Python</li>
+                <li class="chip">SQL</li>
+                <li class="chip">Octave</li>
+                <li class="chip">AWS S3</li>
+              </ul>
+              <ul class="bullets">
+                <li>Built a custom dashboard that surfaced predicted customer prospects, contributing to a 14% increase in quarterly revenue.</li>
+                <li>Analyzed user flows to identify patterns for reaching high-margin users, generating 11% more profit.</li>
+                <li>Improved customer lifetime value by 8% with a live quadrant model that clarified when and why customers clicked.</li>
+                <li>Applied K-means clustering and market segmentation to improve user profiling, and wrote Python scripts to monitor AWS Redshift budgets.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <article class="card experience-card">
+              <div class="experience-card__top">
+                <h3 class="experience-card__role">Machine Learning Intern <span class="at">at</span> Genimous Technology</h3>
+                <p class="pill">Jun 2017 – Sep 2017</p>
+              </div>
+              <ul class="chips" aria-label="Technologies used">
+                <li class="chip">Python</li>
+                <li class="chip">scikit-learn</li>
+                <li class="chip">NumPy / SciPy</li>
+                <li class="chip">TensorFlow</li>
+              </ul>
+              <ul class="bullets">
+                <li>Filtered out 92% of fraudulent clicks for clients by using Python clustering to group bot accounts.</li>
+                <li>Improved ad revenue by implementing the FTRL algorithm to adjust how consumer clicks were weighted.</li>
+                <li>Cut quarterly spending by more than 15% by adding server-side fraud checks.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Education</p>
+          <h2 class="section__title">Where I studied</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="card edu-card reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__badge">M.S.</span>
+              <p class="pill">2021 – 2025</p>
+            </div>
+            <h3 class="edu-card__school">Georgia Institute of Technology</h3>
+            <p class="edu-card__degree">Master of Science in Computer Science · Machine Learning specialization</p>
+            <p class="edu-card__note">Georgia Tech Online Master of Science in Computer Science (OMSCS)</p>
+          </article>
+
+          <article class="card edu-card reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__badge">B.S.</span>
+              <p class="pill">2016 – 2020</p>
+            </div>
+            <h3 class="edu-card__school">University of California, Santa Cruz</h3>
+            <p class="edu-card__degree">B.S. Computer Science · Minor in Applied Math and Statistics</p>
+            <p class="edu-card__note">Co-President, Web and Mobile App Development Club (WAM)</p>
+          </article>
+        </div>
+
+        <div class="education-subhead reveal">
+          <h3 class="education-subhead__title">Relevant coursework</h3>
+        </div>
+
+        <div class="coursework card reveal">
+          <ul class="chips chips--coursework">
+            <li class="chip chip--lg">Algorithms and Abstract Data Types</li>
+            <li class="chip chip--lg">Computational Complexities</li>
+            <li class="chip chip--lg">Applied Discrete Math</li>
+            <li class="chip chip--lg">Artificial Intelligence</li>
+            <li class="chip chip--lg">Machine Learning</li>
+            <li class="chip chip--lg">Comparative Programming Languages</li>
+            <li class="chip chip--lg">Computational Models</li>
+            <li class="chip chip--lg">Computer Architecture</li>
+            <li class="chip chip--lg">Algorithm Analysis</li>
+            <li class="chip chip--lg">Data Structures</li>
+            <li class="chip chip--lg">Linear Algebra</li>
+            <li class="chip chip--lg">Operating Systems</li>
+            <li class="chip chip--lg">Ordinary Differential Equations</li>
+            <li class="chip chip--lg">Probability and Stochastic Analysis</li>
+            <li class="chip chip--lg">Vector Calculus I/II/III</li>
+            <li class="chip chip--lg">Web Applications</li>
+            <li class="chip chip--lg">Software Engineering</li>
+            <li class="chip chip--lg">Database Systems I/II</li>
+            <li class="chip chip--lg">Distributed Systems</li>
+            <li class="chip chip--lg">Classical and Bayesian Inference</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Selected work</p>
+          <h2 class="section__title">A project I'm proud of</h2>
+        </div>
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <img src="img/paint_cover.PNG" alt="P.AI.NT painting style transfer project screenshot" width="839" height="561">
+            <p class="project-card__caption" aria-hidden="true">style transfer · 2019</p>
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__meta">2019 · UC Santa Cruz research project</p>
+            <h3>P.AI.NT</h3>
+            <ul class="chips" aria-label="Technologies used">
+              <li class="chip">Python</li>
+              <li class="chip">TensorFlow</li>
+              <li class="chip">CNN</li>
+              <li class="chip">DeepCopy</li>
+              <li class="chip">NumPy / SciPy</li>
+            </ul>
+            <p>
+              P.AI.NT was an exploration of image style transfer — repainting images in the style of existing artworks. Building on the fast-transfer research of Ulyanov and Gatys, it used logarithmic loss functions to improve stylization quality and experiment with a new approach to traditional image styling.
+            </p>
+            <a class="btn btn--ghost" href="paint_conference.pdf" target="_blank" rel="noopener">
+              Read the paper <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-panel__content">
+            <p class="section__label section__label--light">Contact</p>
+            <h2>Say hello.</h2>
+            <p>I'm currently an AI engineer at Adobe, working on machine learning, evaluation, and ethical use of AI for everyday products. Whether you'd like to talk about AI, swap ideas, or just say hello, I'd be glad to hear from you.</p>
+          </div>
+
+          <div class="contact-panel__actions">
+            <a class="btn btn--light" href="mailto:juliusfan98@gmail.com">juliusfan98@gmail.com</a>
+            <a class="contact-panel__phone" href="tel:+19493254087">(+1) 949-325-4087</a>
+            <div class="contact-panel__socials">
+              <a class="social-btn social-btn--light" href="https://github.com/concealedtea" target="_blank" rel="noopener" aria-label="GitHub profile">
+                <i class="icon-github-circled" aria-hidden="true"></i>
+              </a>
+              <a class="social-btn social-btn--light" href="mailto:juliusfan98@gmail.com" aria-label="Send an email">
+                <i class="icon-mail-alt" aria-hidden="true"></i>
+              </a>
+              <a class="social-btn social-btn--light" href="https://www.linkedin.com/in/juliusfan/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+                <i class="icon-linkedin-squared" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">JF</span>
+        <div>
+          <p class="footer__name">Julius Fan</p>
+          <p class="footer__role">AI Engineer at Adobe</p>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a class="social-btn" href="https://github.com/concealedtea" target="_blank" rel="noopener" aria-label="GitHub profile">
+          <i class="icon-github-circled" aria-hidden="true"></i>
+        </a>
+        <a class="social-btn" href="mailto:juliusfan98@gmail.com" aria-label="Send an email">
+          <i class="icon-mail-alt" aria-hidden="true"></i>
+        </a>
+        <a class="social-btn" href="https://www.linkedin.com/in/juliusfan/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+          <i class="icon-linkedin-squared" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© <span id="year">2026</span> Julius Fan. All rights reserved.</p>
+        <p class="footer__note">Thanks for stopping by.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+
+  <script src="js/index.js"></script>
 </body>
-
 </html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julius Fan — Resume</title>
+<style>
+  :root {
+    --paper: #ffffff;
+    --ink: #1f1b16;
+    --muted: #665e54;
+    --accent: #a9502e;
+    --line: #ddd5c8;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: #e9e4dc;
+    color: var(--ink);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    font-size: 9.3pt;
+    line-height: 1.37;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 8.5in;
+    min-height: 11in;
+    margin: 28px auto;
+    padding: 0.55in 0.6in;
+    background: var(--paper);
+    box-shadow: 0 10px 34px rgba(40, 30, 20, 0.14);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 14pt;
+  }
+
+  li {
+    margin: 0 0 1.3pt;
+    padding-left: 1pt;
+  }
+
+  li::marker {
+    color: var(--accent);
+  }
+
+  .header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24pt;
+    padding-bottom: 9pt;
+    border-bottom: 1.5px solid var(--ink);
+  }
+
+  .header h1 {
+    font-size: 27pt;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .headline {
+    margin-top: 5pt;
+    color: var(--accent);
+    font-size: 10pt;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  .contact {
+    padding-bottom: 1pt;
+    color: var(--muted);
+    font-size: 8.5pt;
+    line-height: 1.6;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .contact a {
+    color: var(--ink);
+  }
+
+  .summary {
+    margin-top: 10pt;
+    font-size: 9.5pt;
+    line-height: 1.5;
+  }
+
+  .section {
+    margin-top: 11pt;
+  }
+
+  .section h2 {
+    margin-bottom: 7pt;
+    padding-bottom: 3pt;
+    border-bottom: 1px solid var(--line);
+    color: var(--accent);
+    font-family: "Segoe UI", -apple-system, Arial, sans-serif;
+    font-size: 8.6pt;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    break-after: avoid;
+  }
+
+  .job {
+    margin-bottom: 8pt;
+  }
+
+  .job:last-child {
+    margin-bottom: 0;
+  }
+
+  .job-head,
+  .role-head,
+  .edu-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12pt;
+  }
+
+  .job-head h3 {
+    font-size: 11.4pt;
+  }
+
+  .job-sub {
+    margin-top: 1pt;
+    color: var(--muted);
+    font-size: 8.8pt;
+  }
+
+  .dates {
+    flex-shrink: 0;
+    color: var(--muted);
+    font-size: 8.5pt;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .role {
+    margin-top: 6pt;
+    break-inside: avoid;
+  }
+
+  .role-head h4 {
+    font-family: "Segoe UI", -apple-system, Arial, sans-serif;
+    font-size: 9.6pt;
+    font-weight: 600;
+  }
+
+  .role ul {
+    margin-top: 3pt;
+  }
+
+  .context,
+  .note {
+    margin-top: 2pt;
+    color: var(--muted);
+    font-size: 8.8pt;
+    font-style: italic;
+  }
+
+  .earlier {
+    margin-top: 6pt;
+    padding-top: 5pt;
+    border-top: 1px dotted var(--line);
+    color: var(--muted);
+    font-size: 8.4pt;
+  }
+
+  .skills {
+    display: grid;
+    gap: 2.4pt;
+    font-size: 9pt;
+  }
+
+  .skills strong {
+    color: var(--ink);
+  }
+
+  .edu {
+    margin-bottom: 8pt;
+    break-inside: avoid;
+  }
+
+  .edu:last-child {
+    margin-bottom: 0;
+  }
+
+  .edu-head h3 {
+    font-size: 10.6pt;
+  }
+
+  .degree {
+    margin-top: 1.5pt;
+    font-size: 9.2pt;
+  }
+
+  .project {
+    break-inside: avoid;
+  }
+
+  .project-desc {
+    margin-top: 2.5pt;
+    font-size: 9.2pt;
+  }
+
+  .coursework {
+    margin-top: 8pt;
+    padding-top: 6pt;
+    border-top: 1px dotted var(--line);
+    color: var(--muted);
+    font-size: 8.6pt;
+  }
+
+  .coursework strong {
+    color: var(--ink);
+  }
+
+  @media print {
+    @page {
+      size: letter;
+      margin: 0.5in 0.58in;
+    }
+
+    body {
+      background: #fff;
+      font-size: 9.3pt;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    .page {
+      width: auto;
+      min-height: 0;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .job {
+      break-inside: auto;
+    }
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div>
+        <h1>Julius Fan</h1>
+        <p class="headline">AI Engineer · ML, Evaluation &amp; Responsible AI</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:juliusfan98@gmail.com">juliusfan98@gmail.com</a> · <a href="tel:+19493254087">(+1) 949-325-4087</a><br>
+        <a href="https://www.linkedin.com/in/juliusfan/">linkedin.com/in/juliusfan</a> · <a href="https://github.com/concealedtea">github.com/concealedtea</a><br>
+        San Francisco Bay Area
+      </div>
+    </header>
+
+    <p class="summary">
+      AI engineer at Adobe focused on machine learning, evaluation, and ethical use of AI in everyday products. I build evaluation systems and tooling that help teams ship model-backed features with more confidence, and I enjoy turning ambiguous quality questions into practical metrics.
+    </p>
+
+    <section class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        <p><strong>Languages:</strong> Python, C#, SQL</p>
+        <p><strong>ML &amp; Evaluation:</strong> TensorFlow, scikit-learn, NumPy/SciPy, K-means clustering, bias and responsible AI evaluation, metric design, prompt engineering, LangSmith</p>
+        <p><strong>Cloud &amp; Infrastructure:</strong> AWS (Redshift, S3, Lambda), Kubernetes/EKS, Helm</p>
+        <p><strong>Collaboration:</strong> Cross-team technical leadership, technical interviewing, design-doc review, Go/No-Go evaluation</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Adobe</h3>
+            <p class="job-sub">Acrobat &amp; Reader Engineering · San Jose, CA</p>
+          </div>
+          <p class="dates">Mar 2021 – Present</p>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h4>Machine Learning Engineer</h4>
+            <p class="dates">2026 – Present</p>
+          </div>
+          <ul>
+            <li>Delivered a one-click PLG evaluation dataset for the School Work documents category, achieving a 92.2% perfect-score rate, and followed up with analysis of lower-scoring subcategories to give training teams actionable feedback.</li>
+            <li>Led integration of Prompt Poet into VGT and ran demos and info sessions that led Omni, podcasts, and the Venice GenTech team to begin adopting it, speeding up prompt engineering across teams.</li>
+            <li>Architecting a cloud-based prompt storage solution on LangSmith to cut time-to-production and speed up prompt testing iteration.</li>
+            <li>Expanded the AutoEval framework for the Tesseract Intelligent Prompt initiative with multi-model support across 4 base models and 3 new metrics (including diversity scoring), and built visualizations that informed product decisions and cut manual analysis by 10+ hours per week.</li>
+            <li>Partnered with the Agentic Framework team on backend integrations for AI pipelines, acting as a technical bridge between the Tesseract and Agentic teams to align evaluation approaches and speed up architecture decisions.</li>
+            <li>Interviewed 4 candidates for machine learning engineer openings; use Claude daily for code creation, review, and design-doc proofreading.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h4>AI Software Development Engineer</h4>
+            <p class="dates">2025 – 2026</p>
+          </div>
+          <ul>
+            <li>Architected the Bias AutoEvaluation system and integrated it into FastPass, turning a manual workflow into a one-click solution and reducing evaluation turnaround from 2–3 days to under 3 hours.</li>
+            <li>Delivered Go/No-Go evaluations (summaries and ethics) for the Offline Assistant across models including Qwen3 and GPT-5, and supported BabelDoc and Gemini evaluation work.</li>
+            <li>Designed new metrics for the Intelligent Prompt autocomplete feature (diversity and contextual intelligence), applying ML coursework to measure quality where existing metrics fell short.</li>
+            <li>Created the expansion plan for the Bias dataset; presented the AutoEval framework to leadership and led the Ethics Brown Bag demo.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h4>Software Development Engineer</h4>
+            <p class="dates">2023 – 2025</p>
+          </div>
+          <ul>
+            <li>Spearheaded the Bias evaluation component across five milestone releases, supplying results used for ethics review and release go/no-go decisions.</li>
+            <li>Designed and generated Bias datasets (transcript, single-document, multi-document); co-developed the Bias AutoEvaluation framework.</li>
+            <li>Led the ML auto-triage project for test automation (STAR), moving infrastructure toward an EKS/Kubernetes deployment with Helm.</li>
+            <li>Proposed and led design of "Atlas as a Service."</li>
+          </ul>
+        </div>
+
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Spigot, Inc.</h3>
+            <p class="job-sub">Fort Myers &amp; Cape Coral, FL</p>
+          </div>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h4>Software Engineer</h4>
+            <p class="dates">Aug 2020 – Mar 2021</p>
+          </div>
+          <p class="context">Returned full-time after graduating from UC Santa Cruz.</p>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h4>Software Engineer Intern</h4>
+            <p class="dates">Jun 2018 – Sep 2019</p>
+          </div>
+          <ul>
+            <li>Built a custom dashboard that surfaced predicted customer prospects, contributing to a 14% increase in quarterly revenue.</li>
+            <li>Analyzed user flows to identify patterns for reaching high-margin users, generating 11% more profit.</li>
+            <li>Improved customer lifetime value by 8% with a live quadrant model that clarified when and why customers clicked.</li>
+            <li>Improved user profiling by applying K-means clustering and market segmentation to group consumers into more manageable segments.</li>
+            <li>Wrote Python scripts to monitor AWS Redshift databases, helping shift advertiser budgets away from unnecessary spend.</li>
+            <li>Built a C# and SQL data pipeline that supplied the marketing team with reliable reporting.</li>
+            <li>Built a front-end that let teammates run complex search queries without writing them by hand.</li>
+            <li>Led multi-stage customer acquisition plans informed by analytics, focused on engaging active customers earlier to improve retention.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Genimous Technology</h3>
+            <p class="job-sub">Machine Learning Intern</p>
+          </div>
+          <p class="dates">Jun 2017 – Sep 2017</p>
+        </div>
+        <ul>
+          <li>Filtered out 92% of fraudulent clicks for clients by using Python clustering to group bot accounts.</li>
+          <li>Improved ad revenue by implementing the FTRL algorithm to adjust how consumer clicks were weighted.</li>
+          <li>Cut quarterly spending by more than 15% by adding server-side fraud checks.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+
+      <div class="edu">
+        <div class="edu-head">
+          <h3>Georgia Institute of Technology</h3>
+          <p class="dates">2021 – 2025</p>
+        </div>
+        <p class="degree">M.S. Computer Science, Machine Learning specialization · OMSCS</p>
+      </div>
+
+      <div class="edu">
+        <div class="edu-head">
+          <h3>University of California, Santa Cruz</h3>
+          <p class="dates">2016 – 2020</p>
+        </div>
+        <p class="degree">B.S. Computer Science · Minor in Applied Mathematics and Statistics</p>
+        <p class="note">Co-President, Web and Mobile App Development Club (WAM)</p>
+      </div>
+
+      <p class="coursework"><strong>Selected coursework:</strong> Machine Learning, Artificial Intelligence, Distributed Systems, Database Systems, Algorithms, Linear Algebra, Probability &amp; Stochastic Analysis.</p>
+    </section>
+
+    <section class="section">
+      <h2>Selected Project</h2>
+      <div class="project">
+        <div class="edu-head">
+          <h3>P.AI.NT — Image Style Transfer</h3>
+          <p class="dates">2019</p>
+        </div>
+        <p class="degree">UC Santa Cruz research project</p>
+        <p class="project-desc">Explored image style transfer — repainting images in the style of existing artworks. Building on the fast-transfer research of Ulyanov and Gatys, P.AI.NT used logarithmic loss functions to improve stylization quality and experiment with a new approach to traditional image styling.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
